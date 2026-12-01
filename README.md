@@ -21,6 +21,17 @@
 
 ## PROCEDURE:
 
+1. Open the Variables section.
+2. Verify the acceleration diagram.
+3. Check the link lengths and angular positions.
+4. Verify angular velocity and linear velocity values.
+5. Check angular and linear acceleration values.
+6. Verify the units and calculated values.
+7. Confirm that all details are displayed correctly.
+
+
+
+
 
 ## Output:
 
